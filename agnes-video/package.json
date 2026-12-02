@@ -1,0 +1,12 @@
+{
+  "name": "agnes-video-tool",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agnes AI 视频生成工具，本地 Node 服务同时提供页面与 API 转发",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
